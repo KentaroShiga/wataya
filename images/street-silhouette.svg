@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+    <!-- 背景の山々（比叡山、東山連峰） -->
+    <path d="M0 200 L30 120 L60 200" fill="#333" opacity="0.1"/>
+    <path d="M40 200 L70 100 L100 200" fill="#333" opacity="0.1"/>
+    <path d="M80 200 L110 80 L140 200" fill="#333" opacity="0.1"/>
+    <path d="M120 200 L150 90 L180 200" fill="#333" opacity="0.1"/>
+    
+    <!-- 寺院の屋根（金閣寺、清水寺など） -->
+    <path d="M60 120 L70 100 L80 120" fill="#333" opacity="0.1"/>
+    <path d="M70 100 L75 90 L80 100" fill="#333" opacity="0.1"/>
+    <path d="M120 110 L130 90 L140 110" fill="#333" opacity="0.1"/>
+    <path d="M130 90 L135 80 L140 90" fill="#333" opacity="0.1"/>
+    
+    <!-- 町家の建物群 -->
+    <path d="M0 200 L15 160 L30 200" fill="#333" opacity="0.1"/>
+    <path d="M30 200 L45 140 L60 200" fill="#333" opacity="0.1"/>
+    <path d="M60 200 L75 130 L90 200" fill="#333" opacity="0.1"/>
+    <path d="M90 200 L105 150 L120 200" fill="#333" opacity="0.1"/>
+    <path d="M120 200 L135 120 L150 200" fill="#333" opacity="0.1"/>
+    <path d="M150 200 L165 140 L180 200" fill="#333" opacity="0.1"/>
+    <path d="M180 200 L195 110 L210 200" fill="#333" opacity="0.1"/>
+    <path d="M210 200 L225 130 L240 200" fill="#333" opacity="0.1"/>
+    <path d="M240 200 L255 150 L270 200" fill="#333" opacity="0.1"/>
+    
+    <!-- 町家の窓や格子 -->
+    <path d="M45 160 L50 155 L55 160" fill="#333" opacity="0.1"/>
+    <path d="M105 170 L110 165 L115 170" fill="#333" opacity="0.1"/>
+    <path d="M165 150 L170 145 L175 150" fill="#333" opacity="0.1"/>
+    <path d="M225 160 L230 155 L235 160" fill="#333" opacity="0.1"/>
+    
+    <!-- 地面と石畳 -->
+    <path d="M0 200 L300 200" fill="#333" opacity="0.1"/>
+    <path d="M0 200 L30 195 L60 200" fill="#333" opacity="0.1"/>
+    <path d="M60 200 L90 195 L120 200" fill="#333" opacity="0.1"/>
+    <path d="M120 200 L150 195 L180 200" fill="#333" opacity="0.1"/>
+    <path d="M180 200 L210 195 L240 200" fill="#333" opacity="0.1"/>
+</svg> 

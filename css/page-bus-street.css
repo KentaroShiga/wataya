@@ -1,0 +1,203 @@
+body {
+	background: #F6F5F0;
+		  justify-content: center;
+  align-items: center;
+}
+.top-content {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+	padding: 15px 50px;
+}
+.street-top {
+background-image: url('https://wataya-avenue.com/wp-content/themes/the-thor-child/images/street-background.jpg');
+}
+.bus-stop-top {
+background-image: url('https://wataya-avenue.com/wp-content/themes/the-thor-child/images/bus-stop-background.jpg');
+}
+
+.street-intro {
+  width: 40%;
+	max-width: 760px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 0 auto; /* 左右中央配置 */
+}
+
+.street-intro__title {
+  text-align: center;
+  color: black;
+  font-size: 38px;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.street-intro__description {
+  color: #333333;
+  font-size: 14px;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-weight: 300;
+  line-height: 1.5;
+  text-align: justify; /* 両端揃え */
+}
+.busstop-busstop {
+	background: white;
+}
+
+.archive {
+	display: grid !important;
+	grid-template-columns: repeat(2, 1fr) ;
+}
+.archive__item {
+	padding: 10px 5px 10px 10px;
+}
+/* アーカブページの投稿リストのスタイル */
+.archive .posts-container { /* posts-container は、投稿リストを囲む要素のクラス名に置き換えてください */
+  display: flex; /* Flexboxを使用 */
+  flex-wrap: wrap; /* 折り返しを有効にする */
+}
+.updated-date {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 5px;
+}
+.attetions .main-heading,
+.attetions .sub-heading,
+.attetions .tag-container {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tag-container {
+    padding: 25px 30px;
+    border: 1px #CCCCCC solid;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.tag {
+    color: #333333;
+    font-size: 15px;
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    line-height: 30px;
+    word-wrap: break-word;
+    cursor: pointer;
+}
+@media screen and (min-width: 769px) {
+  .l-wrapper .l-main .archive {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .l-wrapper .l-main .archive .archive__item {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+
+/* レスポンシブ対応（必要に応じて） */
+@media (max-width: 768px) { /* 画面幅が768px以下の場合 */
+	.top-content {
+		padding: 15px 5px;
+	}
+	.street-intro {
+		 padding: 10px 15px;
+	}
+	.street-intro__title {
+	font-size: 20px;
+	  padding: 0px 20px;
+		margin: 0;
+	}
+	.street-intro__description {
+		font-size: 12px;
+	}
+  .archive .posts-container article {
+    width: calc(100% - 20px); /* 1列表示にする */
+  }
+}
+
+/* 全体のスタイル */
+.wpcf7-form {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 700px;
+  width: 160%;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+}
+
+/* 横並びにするためのスタイル */
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.form-row label {
+  width: 30%; /* ラベルの幅 */
+  margin-right: 10px;
+  text-align: right;
+  font-weight: bold;
+  padding-right: 10px;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row input[type="tel"],
+.form-row textarea {
+  width: 70%; /* 入力フィールドの幅 */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* テキストエリア */
+.form-row textarea {
+  resize: vertical; /* 縦方向にサイズ変更可能 */
+  height: 150px; /* テキストエリアの高さ */
+}
+
+/* 必須項目のアスタリスク */
+.form-row label span {
+  color: red;
+}
+
+/* プライバシーポリシー */
+.privacy-note {
+  text-align: center;
+  font-size: small;
+  margin-bottom: 15px;
+}
+
+/* 送信ボタン */
+.wpcf7-form input[type="submit"] {
+  background-color: #d6e9c6;
+  color: #333;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+}
+
+.wpcf7-form input[type="submit"]:hover {
+  background-color: #c5e3b3;
+}

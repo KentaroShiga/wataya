@@ -1,0 +1,149 @@
+.street-street {
+		background-color: #fff;
+	padding-top: 20px;
+}
+
+/* 大カテゴリを横並びに、左揃え */
+.street-container {
+  display: flex;
+  flex-wrap: wrap; /* 次の行に折り返す */
+  justify-content: flex-start; /* 左揃え */
+  gap: 16px; /* 大カテゴリ間のスペース */
+	
+}
+
+/* 大カテゴリを囲むコンテナ */
+.large-container {
+  flex: 0 1 auto; /* サイズが自動調整される */
+  margin: 0 0 100px 25px;
+  width: auto; /* 横幅を自動調整 */
+}
+
+/* 大カテゴリ */
+.street-large {
+  padding: 6px 40px 8px 41px;
+  background: rgba(232, 175, 213, 0.73);
+  text-align: center;
+  height: 50px; /* 高さを固定 */
+    opacity: 1; /* 初期状態の opacity を 1 に設定 */
+    /* その他のスタイル */
+}
+
+
+.street-large div {
+  width: 100%;
+  text-align: center;
+  color: #333;
+  font-size: 15px;
+  font-family: "Noto Sans JP", sans-serif;
+  font-weight: 500;
+  line-height: 40px;
+  word-wrap: break-word;
+}
+
+/* 小カテゴリリストを絶対配置 */
+.street-small-container {
+  position: absolute; /* 親カテゴリに依存せず、画面左端に表示 */
+  top: 200px; /* 少し下に調整 */
+  display: flex;
+  justify-content: flex-start; /* 左揃え */
+  z-index: 10; /* 他の要素より前面に表示 */
+  flex-wrap: wrap; /* 横並びにするためにwrapを防ぐ */
+}
+/* 小カテゴリのコンテナ */
+.street-small-container {
+  position: fixed;
+  top: auto;
+  width: 100%;
+	max-width: 1440px;
+  z-index: 10;
+  display: none;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 10px;
+}
+/* 小カテゴリのスタイル */
+.street-small {
+  padding: 8px;
+  display: flex;
+  background-color: white;
+  margin: 10px 0 20px 0px;
+  color: #333;
+   font-size: 15px;
+  font-family: "Noto Sans JP", sans-serif;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: center;
+  border: 1px solid rgba(232, 175, 213, 0.73); /* 枠線 */
+  border-radius: 10px;
+  white-space: nowrap; /* 文字が折り返されないようにする */
+  flex: 0 1 auto; /* サイズが自動調整される */
+  transition: background-color 0.3s ease, color 0.3s ease; /* ホバー時の変化を滑らかにする */
+}
+
+
+.street-small:hover {
+  background-color: #f0f0f0; /* 例：ホバー時の背景色を少し暗くする */
+  color: #000; /* 例：ホバー時の文字色を黒にする */
+}
+
+/* 薄い抹茶色のボタン（南北路） */
+.street-large.green-button {
+  background-color: #b3e6b3; /* 少し彩度を上げた薄い抹茶色 */
+  color: #333; /* テキストの色 */
+  border: 1px solid #d3e4d3; /* 枠線の色 */
+  /* 必要に応じて、padding, margin, font-sizeなどを調整 */
+}
+
+.street-small.small-green {
+	border: 1px solid #b3e6b3; /* 少し彩度を上げた薄い抹茶色 */
+}
+
+/* 例：.street-small-container の下にある要素が .sub-heading の場合 */
+.street-line {
+  margin-top: 0; /* 初期マージンを0に設定 */
+}
+
+
+@media screen and (max-width: 768px) {
+	/* 大カテゴリを横並びに、左揃え */
+.street-container {
+  display: flex;
+  flex-wrap: wrap; /* 次の行に折り返す */
+  justify-content: flex-start; /* 左揃え */
+  gap: 10px; /* 大カテゴリ間のスペース */
+}
+/* 大カテゴリを囲むコンテナ */
+.large-container {
+  flex: 0 1 auto; /* サイズが自動調整される */
+  margin: 0 0 80px 15px;
+  width: auto; /* 横幅を自動調整 */
+}
+  .street-large {
+    width: 75px;
+    height: 30px;
+    padding: 0; /* パディングを削除 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .street-large div {
+    width: 100%; /* 幅を100%に設定 */
+    height: 100%; /* 高さを100%に設定 */
+    padding: 0;
+    white-space: nowrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .street-small {
+    padding: 7px;
+    line-height: 14px;
+    min-width: 80px;
+    border-radius: 5px;
+    margin: 0;
+  }
+}
